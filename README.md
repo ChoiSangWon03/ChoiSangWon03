@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-    <img alt="Choi Sang Won — Embedded Systems, FPGA / RTL, Robotics, and Software Engineering" src="assets/hero-light.png" width="100%">
-  </picture>
+  <img src="assets/hero-dark.gif" alt="Choi Sang Won — Embedded Systems, FPGA / RTL, Robotics, and Software Engineering" width="100%">
 </p>
 
 <br>
