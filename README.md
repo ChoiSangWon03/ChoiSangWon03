@@ -1,8 +1,5 @@
 <a href="https://choisangwon03.github.io/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-a-dark.png">
-  <img src="assets/banner-a-light.png" alt="최상원. 공장에서 불편했던 일을 회로와 코드로 고칩니다. 눌러서 포트폴리오 보기" width="100%">
-</picture>
+<img src="assets/banner-silver.png" alt="최상원. 생산 현장 경험에 AI 활용을 더한 임베디드 엔지니어. 눌러서 포트폴리오 보기" width="100%">
 </a>
 
 생산 현장에서 반복 작업과 검사가 막힐 때 프로그램과 지그를 만들어 풀었습니다. 지금은 STM32와 FPGA 시스템, 그 시스템과 함께 쓰는 PC 도구를 만듭니다.
