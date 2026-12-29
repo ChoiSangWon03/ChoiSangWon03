@@ -1,6 +1,6 @@
 <a href="https://choisangwon03.github.io/"><img src="assets/banner-motion.webp" alt="최상원. 생산 현장 경험에 AI 활용을 더한 임베디드 엔지니어. 눌러서 포트폴리오 보기" width="100%"></a>
 
-<p>생산 현장에서 일할 때, 손으로 하던 검사와 라벨 작업을 지그와 프로그램으로 바꿨습니다. 지금은 STM32와 FPGA를 다룹니다. AI 도구를 써서 앱과 게임도 만듭니다.</p>
+<p>생산 현장에서 손으로 하던 검사와 라벨 작업을 지그와 프로그램으로 바꿔 왔고, 지금은 STM32와 FPGA를 다루고 있습니다. AI 활용 역량을 키우고 싶어서 AI 코딩 도구로 앱과 게임도 만들어 보고 있습니다.</p>
 
 <p><a href="https://choisangwon03.github.io/">Portfolio</a> · <a href="https://choisangwon03.github.io/#can">할 수 있는 일</a> · <a href="https://choisangwon03.github.io/#work">대표작</a> · <a href="https://choisangwon03.github.io/#all">전체 작업</a> · <a href="mailto:choisangwon03@gmail.com">Email</a></p>
 
