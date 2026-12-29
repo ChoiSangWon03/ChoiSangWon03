@@ -1,4 +1,4 @@
-<a href="https://choisangwon03.github.io/"><img src="assets/banner.png" alt="최상원. 생산 현장 경험에 AI 활용을 더한 임베디드 엔지니어. 눌러서 포트폴리오 보기" width="100%"></a>
+<a href="https://choisangwon03.github.io/"><img src="assets/banner-motion.svg" alt="최상원. 생산 현장 경험에 AI 활용을 더한 임베디드 엔지니어. 눌러서 포트폴리오 보기" width="100%"></a>
 
 <p>생산 현장에서 일할 때, 손으로 하던 검사와 라벨 작업을 지그와 프로그램으로 바꿨습니다. 지금은 STM32와 FPGA를 다룹니다. AI 도구를 써서 앱과 게임도 만듭니다.</p>
 
@@ -22,7 +22,7 @@
 <a href="https://choisangwon03.github.io/projects/franka-reach-rl/index.html"><img src="assets/franka-reach.webp" alt="Franka Reach RL. 1인 · AI 적극 활용, 기획·방향은 본인. 시뮬레이션에서 로봇팔이 목표까지 손을 뻗게 학습시켰습니다. 평가 기준은 먼저 정했습니다." width="49%"></a>
 <a href="https://choisangwon03.github.io/projects/visionarm/index.html"><img src="assets/visionarm.webp" alt="VisionArm. 1인 · AI 적극 활용, 골판지 프레임은 본인. 골판지로 팔을 만들었습니다. 카메라 화면을 보며 PC에서 움직입니다." width="49%"></a>
 <a href="https://choisangwon03.github.io/projects/datasheet-copilot/index.html"><img src="assets/datasheet.webp" alt="Datasheet Copilot. 1인 · AI 적극 활용. 데이터시트에 물어보면 근거가 있는 쪽을 찾아 줍니다. 근거가 없으면 없다고 답합니다." width="49%"></a>
-<a href="https://choisangwon03.github.io/projects/robolink-4/index.html"><img src="assets/robolink4.webp" alt="RoboLink-4 KiCad. 1인 · AI 코딩 도구로 제작, 기획과 방향 결정은 본인. 4층 PCB를 설계하고 검토했습니다." width="49%"></a>
+<a href="https://choisangwon03.github.io/projects/robolink-4/index.html"><img src="assets/robolink4.webp" alt="RoboLink-4 KiCad. 1인 · AI 적극 활용, 기획·방향은 본인. 4층 PCB를 설계하고 검토했습니다." width="49%"></a>
 </p>
 
 <h3>일하는 방식</h3>
