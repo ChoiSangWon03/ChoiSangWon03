@@ -12,7 +12,7 @@
 
 <p>
 <a href="https://choisangwon03.github.io/projects/basys3-ondevice-ai/index.html"><img src="assets/basys3.webp" alt="Basys3 On-Device AI. 3인 팀 · 담당: 구현. PC는 데이터와 화면만 맡고, 학습은 FPGA 보드 안에서 합니다" width="49%"></a>
-<a href="https://choisangwon03.github.io/projects/visionrover/index.html"><img src="assets/visionrover.webp" alt="VisionRover. 1인 · AI 활용. 카메라를 보며 조종하고, 명령이 끊기면 멈추는 로버를 만들었습니다" width="49%"></a>
+<a href="https://choisangwon03.github.io/projects/visionrover/index.html"><img src="assets/visionrover.webp" alt="VisionRover. 1인 · AI 활용. 카메라를 보며 조종하고 로봇팔로 물건을 집는 로버를 만들었습니다" width="49%"></a>
 <a href="https://choisangwon03.github.io/projects/rtl-logic-studio/index.html"><img src="assets/rtl.webp" alt="RTL Logic Studio. 1인 · AI 활용. Verilog 회로 구조와 XSim 파형을 한 화면에서 보여 줍니다" width="49%"></a>
 <a href="https://choisangwon03.github.io/projects/conflux/index.html"><img src="assets/conflux.webp" alt="CONFLUX. 1인 · AI 활용. Claude Code·Codex 화면을 한 창에 나란히 띄워 쓰는 Windows 앱" width="49%"></a>
 <a href="https://choisangwon03.github.io/projects/luxbit/index.html"><img src="assets/luxbit.webp" alt="LuxBit. 3인 팀 · 담당: Slave 보드·회로·발표. 두 보드가 LED와 조도 센서로 글자를 주고받고, 받은 글자로 모터를 돌립니다" width="49%"></a>
