@@ -2,7 +2,7 @@
 
 <p>생산 현장에서 손으로 하던 검사와 라벨 작업을 지그와 프로그램으로 바꿔 왔습니다. 지금은 STM32와 FPGA로 임베디드 개발을 하면서, AI를 적극 활용해 앱과 게임까지 여러 분야의 프로젝트를 만들고 있습니다.</p>
 
-<p><a href="https://choisangwon03.github.io/">Portfolio</a> · <a href="https://choisangwon03.github.io/#can">할 수 있는 일</a> · <a href="https://choisangwon03.github.io/#work">대표작</a> · <a href="https://choisangwon03.github.io/#index">전체 작업</a> · <a href="mailto:choisangwon03@gmail.com">Email</a></p>
+<p><a href="https://choisangwon03.github.io/">포트폴리오</a> · <a href="https://choisangwon03.github.io/#can">할 수 있는 일</a> · <a href="https://choisangwon03.github.io/#work">대표작</a> · <a href="https://choisangwon03.github.io/#index">전체 작업</a> · <a href="mailto:choisangwon03@gmail.com">이메일</a></p>
 
 <h3>할 수 있는 일</h3>
 
